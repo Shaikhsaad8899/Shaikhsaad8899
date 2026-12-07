@@ -111,14 +111,6 @@ Planned features:
   <img src="https://github-readme-stats.vercel.app/api?username=Shaikhsaad8899&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shaikhsaad8899&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Shaikhsaad8899&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
-
 ## 🤝 Let's Connect
 
 [![Email](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:saadsk9288@gmail.com)
